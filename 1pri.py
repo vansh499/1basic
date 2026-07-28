@@ -1,0 +1,2 @@
+myid = "vansh"
+print(myid) 
